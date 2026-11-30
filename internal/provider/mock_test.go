@@ -58,6 +58,10 @@ func (m *mockDomainsSvc) Remove(domainId string) (bool, error) {
 	return m.RemoveWithContextFn(context.Background(), domainId)
 }
 
+func (m *mockDomainsSvc) VerifyWithOptions(ctx context.Context, domainId string, _ *resend.VerifyDomainOptions) (bool, error) {
+	return m.VerifyWithContextFn(ctx, domainId)
+}
+
 func (m *mockDomainsSvc) VerifyWithContext(ctx context.Context, domainId string) (bool, error) {
 	return m.VerifyWithContextFn(ctx, domainId)
 }
