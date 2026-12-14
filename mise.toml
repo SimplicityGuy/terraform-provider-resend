@@ -9,7 +9,7 @@ lockfile = true
 [tools]
 # The build toolchain. go.mod's `go` directive stays the minimum language
 # version the module supports.
-go = "1.27.3"
+go = "1.27.5"
 golangci-lint = "2.15.0"
 "aqua:securego/gosec" = "2.30.0"
 "go:golang.org/x/vuln/cmd/govulncheck" = "1.9.0"

@@ -59,6 +59,11 @@ jobs:
       - name: just check
         run: just check
 
+      # Enforce the existing online dependency and standard-library scan.
+      # It needs no secrets and sends only public module paths to vuln.go.dev.
+      - name: just vulncheck
+        run: just vulncheck
+
       # `just check` skips the examples that need another provider's schema
       # (offline); the registry is reachable here, so validate them too.
       - name: just validate-examples-online
